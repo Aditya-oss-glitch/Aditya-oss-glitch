@@ -1322,7 +1322,7 @@ font-weight="400"
 fill="#3fb950"
 text-anchor="start"
 class="runtime-text"
-style="animation-delay:0.50s">[OK] streak metrics :: 1 / 2</text>
+style="animation-delay:0.50s">[OK] streak metrics :: 0 / 2</text>
 
 
 <text
@@ -1407,15 +1407,15 @@ style="animation-delay:0.20s">
 
 <text x="628" y="330" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11px" font-weight="700" fill="#8b949e" text-anchor="start">CONTRIBUTIONS</text>
 <text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:4.160s;animation-duration:2.085s">1</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:6.255s;animation-duration:3.295s">2</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:9.560s;animation-duration:0.490s">4</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:10.060s;animation-duration:0.490s">5</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:10.560s;animation-duration:4.725s">9</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:15.295s;animation-duration:1.755s">12</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:17.060s;animation-duration:0.985s">13</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:18.055s;animation-duration:3.295s">15</text>
-<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:21.360s;animation-duration:0.990s">23</text>
-<text class="contribution-final" x="628" y="372" fill="#3fb950" style="animation-delay:21.370s">23</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:6.255s;animation-duration:3.350s">2</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:9.615s;animation-duration:0.490s">4</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:10.115s;animation-duration:0.490s">5</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:10.615s;animation-duration:4.725s">9</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:15.350s;animation-duration:1.755s">12</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:17.115s;animation-duration:0.985s">13</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:18.110s;animation-duration:3.295s">15</text>
+<text class="contribution-counter" x="628" y="372" fill="#3fb950" style="animation-delay:21.415s;animation-duration:0.990s">23</text>
+<text class="contribution-final" x="628" y="372" fill="#3fb950" style="animation-delay:21.425s">23</text>
 </g>
 
 <g
@@ -1783,6 +1783,9 @@ style="animation-delay:0.40s">
 <g class="graph-day"><title>0 contributions on November 23, 2026</title>
 <rect x="1298" y="498" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on November 23, 2026</title></rect>
 </g>
+<g class="graph-day"><title>0 contributions on November 30, 2026</title>
+<rect x="1311" y="498" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on November 30, 2026</title></rect>
+</g>
 <g class="graph-day"><title>0 contributions on December 2, 2025</title>
 <rect x="635" y="511" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on December 2, 2025</title></rect>
 </g>
@@ -1872,15 +1875,15 @@ style="animation-delay:0.40s">
 </g>
 <g class="graph-day"><title>2 contributions on June 23, 2026</title>
 <rect x="1012" y="511" width="10" height="10" rx="2" fill="#101418"><title>2 contributions on June 23, 2026</title></rect>
-<rect class="graph-reveal" x="1012" y="511" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:9.170s"><title>2 contributions on June 23, 2026</title></rect>
+<rect class="graph-reveal" x="1012" y="511" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:9.225s"><title>2 contributions on June 23, 2026</title></rect>
 </g>
 <g class="graph-day"><title>1 contribution on June 30, 2026</title>
 <rect x="1025" y="511" width="10" height="10" rx="2" fill="#101418"><title>1 contribution on June 30, 2026</title></rect>
-<rect class="graph-reveal" x="1025" y="511" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:9.725s"><title>1 contribution on June 30, 2026</title></rect>
+<rect class="graph-reveal" x="1025" y="511" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:9.780s"><title>1 contribution on June 30, 2026</title></rect>
 </g>
 <g class="graph-day"><title>4 contributions on July 7, 2026</title>
 <rect x="1038" y="511" width="10" height="10" rx="2" fill="#101418"><title>4 contributions on July 7, 2026</title></rect>
-<rect class="graph-reveal" x="1038" y="511" width="10" height="10" rx="2" fill="#006d32" style="animation-delay:10.280s"><title>4 contributions on July 7, 2026</title></rect>
+<rect class="graph-reveal" x="1038" y="511" width="10" height="10" rx="2" fill="#006d32" style="animation-delay:10.335s"><title>4 contributions on July 7, 2026</title></rect>
 </g>
 <g class="graph-day"><title>0 contributions on July 14, 2026</title>
 <rect x="1051" y="511" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on July 14, 2026</title></rect>
@@ -2115,7 +2118,7 @@ style="animation-delay:0.40s">
 </g>
 <g class="graph-day"><title>3 contributions on January 8, 2026</title>
 <rect x="700" y="537" width="10" height="10" rx="2" fill="#101418"><title>3 contributions on January 8, 2026</title></rect>
-<rect class="graph-reveal" x="700" y="537" width="10" height="10" rx="2" fill="#006d32" style="animation-delay:15.070s"><title>3 contributions on January 8, 2026</title></rect>
+<rect class="graph-reveal" x="700" y="537" width="10" height="10" rx="2" fill="#006d32" style="animation-delay:15.125s"><title>3 contributions on January 8, 2026</title></rect>
 </g>
 <g class="graph-day"><title>0 contributions on January 15, 2026</title>
 <rect x="713" y="537" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on January 15, 2026</title></rect>
@@ -2188,7 +2191,7 @@ style="animation-delay:0.40s">
 </g>
 <g class="graph-day"><title>1 contribution on June 25, 2026</title>
 <rect x="1012" y="537" width="10" height="10" rx="2" fill="#101418"><title>1 contribution on June 25, 2026</title></rect>
-<rect class="graph-reveal" x="1012" y="537" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:16.890s"><title>1 contribution on June 25, 2026</title></rect>
+<rect class="graph-reveal" x="1012" y="537" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:16.945s"><title>1 contribution on June 25, 2026</title></rect>
 </g>
 <g class="graph-day"><title>0 contributions on July 2, 2026</title>
 <rect x="1025" y="537" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on July 2, 2026</title></rect>
@@ -2219,7 +2222,7 @@ style="animation-delay:0.40s">
 </g>
 <g class="graph-day"><title>2 contributions on September 3, 2026</title>
 <rect x="1142" y="537" width="10" height="10" rx="2" fill="#101418"><title>2 contributions on September 3, 2026</title></rect>
-<rect class="graph-reveal" x="1142" y="537" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:17.940s"><title>2 contributions on September 3, 2026</title></rect>
+<rect class="graph-reveal" x="1142" y="537" width="10" height="10" rx="2" fill="#0e4429" style="animation-delay:17.995s"><title>2 contributions on September 3, 2026</title></rect>
 </g>
 <g class="graph-day"><title>0 contributions on September 10, 2026</title>
 <rect x="1155" y="537" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on September 10, 2026</title></rect>
@@ -2376,7 +2379,7 @@ style="animation-delay:0.40s">
 </g>
 <g class="graph-day"><title>8 contributions on September 4, 2026</title>
 <rect x="1142" y="550" width="10" height="10" rx="2" fill="#101418"><title>8 contributions on September 4, 2026</title></rect>
-<rect class="graph-reveal" x="1142" y="550" width="10" height="10" rx="2" fill="#39d353" style="animation-delay:21.300s"><title>8 contributions on September 4, 2026</title></rect>
+<rect class="graph-reveal" x="1142" y="550" width="10" height="10" rx="2" fill="#39d353" style="animation-delay:21.355s"><title>8 contributions on September 4, 2026</title></rect>
 </g>
 <g class="graph-day"><title>0 contributions on September 11, 2026</title>
 <rect x="1155" y="550" width="10" height="10" rx="2" fill="#101418"><title>0 contributions on September 11, 2026</title></rect>
@@ -2675,267 +2678,268 @@ style="animation-delay:0.40s">
 <rect class="graph-scanner" x="1272" y="498" width="10" height="10" rx="2" style="animation-delay:7.410s;animation-duration:0.055s"/>
 <rect class="graph-scanner" x="1285" y="498" width="10" height="10" rx="2" style="animation-delay:7.465s;animation-duration:0.055s"/>
 <rect class="graph-scanner" x="1298" y="498" width="10" height="10" rx="2" style="animation-delay:7.520s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="635" y="511" width="10" height="10" rx="2" style="animation-delay:7.575s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="648" y="511" width="10" height="10" rx="2" style="animation-delay:7.630s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="661" y="511" width="10" height="10" rx="2" style="animation-delay:7.685s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="674" y="511" width="10" height="10" rx="2" style="animation-delay:7.740s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="687" y="511" width="10" height="10" rx="2" style="animation-delay:7.795s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="700" y="511" width="10" height="10" rx="2" style="animation-delay:7.850s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="713" y="511" width="10" height="10" rx="2" style="animation-delay:7.905s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="726" y="511" width="10" height="10" rx="2" style="animation-delay:7.960s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="739" y="511" width="10" height="10" rx="2" style="animation-delay:8.015s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="752" y="511" width="10" height="10" rx="2" style="animation-delay:8.070s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="765" y="511" width="10" height="10" rx="2" style="animation-delay:8.125s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="778" y="511" width="10" height="10" rx="2" style="animation-delay:8.180s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="791" y="511" width="10" height="10" rx="2" style="animation-delay:8.235s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="804" y="511" width="10" height="10" rx="2" style="animation-delay:8.290s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="817" y="511" width="10" height="10" rx="2" style="animation-delay:8.345s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="830" y="511" width="10" height="10" rx="2" style="animation-delay:8.400s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="843" y="511" width="10" height="10" rx="2" style="animation-delay:8.455s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="856" y="511" width="10" height="10" rx="2" style="animation-delay:8.510s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="869" y="511" width="10" height="10" rx="2" style="animation-delay:8.565s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="882" y="511" width="10" height="10" rx="2" style="animation-delay:8.620s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="895" y="511" width="10" height="10" rx="2" style="animation-delay:8.675s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="908" y="511" width="10" height="10" rx="2" style="animation-delay:8.730s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="921" y="511" width="10" height="10" rx="2" style="animation-delay:8.785s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="934" y="511" width="10" height="10" rx="2" style="animation-delay:8.840s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="947" y="511" width="10" height="10" rx="2" style="animation-delay:8.895s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="960" y="511" width="10" height="10" rx="2" style="animation-delay:8.950s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="973" y="511" width="10" height="10" rx="2" style="animation-delay:9.005s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="986" y="511" width="10" height="10" rx="2" style="animation-delay:9.060s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="999" y="511" width="10" height="10" rx="2" style="animation-delay:9.115s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1012" y="511" width="10" height="10" rx="2" style="animation-delay:9.170s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="1025" y="511" width="10" height="10" rx="2" style="animation-delay:9.725s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="1038" y="511" width="10" height="10" rx="2" style="animation-delay:10.280s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="1051" y="511" width="10" height="10" rx="2" style="animation-delay:10.835s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1064" y="511" width="10" height="10" rx="2" style="animation-delay:10.890s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1077" y="511" width="10" height="10" rx="2" style="animation-delay:10.945s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1090" y="511" width="10" height="10" rx="2" style="animation-delay:11.000s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1103" y="511" width="10" height="10" rx="2" style="animation-delay:11.055s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1116" y="511" width="10" height="10" rx="2" style="animation-delay:11.110s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1129" y="511" width="10" height="10" rx="2" style="animation-delay:11.165s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1142" y="511" width="10" height="10" rx="2" style="animation-delay:11.220s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1155" y="511" width="10" height="10" rx="2" style="animation-delay:11.275s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1168" y="511" width="10" height="10" rx="2" style="animation-delay:11.330s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1181" y="511" width="10" height="10" rx="2" style="animation-delay:11.385s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1194" y="511" width="10" height="10" rx="2" style="animation-delay:11.440s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1207" y="511" width="10" height="10" rx="2" style="animation-delay:11.495s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1220" y="511" width="10" height="10" rx="2" style="animation-delay:11.550s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1233" y="511" width="10" height="10" rx="2" style="animation-delay:11.605s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1246" y="511" width="10" height="10" rx="2" style="animation-delay:11.660s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1259" y="511" width="10" height="10" rx="2" style="animation-delay:11.715s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1272" y="511" width="10" height="10" rx="2" style="animation-delay:11.770s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1285" y="511" width="10" height="10" rx="2" style="animation-delay:11.825s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1298" y="511" width="10" height="10" rx="2" style="animation-delay:11.880s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="635" y="524" width="10" height="10" rx="2" style="animation-delay:11.935s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="648" y="524" width="10" height="10" rx="2" style="animation-delay:11.990s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="661" y="524" width="10" height="10" rx="2" style="animation-delay:12.045s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="674" y="524" width="10" height="10" rx="2" style="animation-delay:12.100s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="687" y="524" width="10" height="10" rx="2" style="animation-delay:12.155s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="700" y="524" width="10" height="10" rx="2" style="animation-delay:12.210s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="713" y="524" width="10" height="10" rx="2" style="animation-delay:12.265s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="726" y="524" width="10" height="10" rx="2" style="animation-delay:12.320s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="739" y="524" width="10" height="10" rx="2" style="animation-delay:12.375s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="752" y="524" width="10" height="10" rx="2" style="animation-delay:12.430s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="765" y="524" width="10" height="10" rx="2" style="animation-delay:12.485s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="778" y="524" width="10" height="10" rx="2" style="animation-delay:12.540s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="791" y="524" width="10" height="10" rx="2" style="animation-delay:12.595s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="804" y="524" width="10" height="10" rx="2" style="animation-delay:12.650s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="817" y="524" width="10" height="10" rx="2" style="animation-delay:12.705s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="830" y="524" width="10" height="10" rx="2" style="animation-delay:12.760s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="843" y="524" width="10" height="10" rx="2" style="animation-delay:12.815s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="856" y="524" width="10" height="10" rx="2" style="animation-delay:12.870s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="869" y="524" width="10" height="10" rx="2" style="animation-delay:12.925s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="882" y="524" width="10" height="10" rx="2" style="animation-delay:12.980s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="895" y="524" width="10" height="10" rx="2" style="animation-delay:13.035s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="908" y="524" width="10" height="10" rx="2" style="animation-delay:13.090s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="921" y="524" width="10" height="10" rx="2" style="animation-delay:13.145s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="934" y="524" width="10" height="10" rx="2" style="animation-delay:13.200s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="947" y="524" width="10" height="10" rx="2" style="animation-delay:13.255s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="960" y="524" width="10" height="10" rx="2" style="animation-delay:13.310s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="973" y="524" width="10" height="10" rx="2" style="animation-delay:13.365s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="986" y="524" width="10" height="10" rx="2" style="animation-delay:13.420s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="999" y="524" width="10" height="10" rx="2" style="animation-delay:13.475s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1012" y="524" width="10" height="10" rx="2" style="animation-delay:13.530s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1025" y="524" width="10" height="10" rx="2" style="animation-delay:13.585s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1038" y="524" width="10" height="10" rx="2" style="animation-delay:13.640s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1051" y="524" width="10" height="10" rx="2" style="animation-delay:13.695s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1064" y="524" width="10" height="10" rx="2" style="animation-delay:13.750s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1077" y="524" width="10" height="10" rx="2" style="animation-delay:13.805s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1090" y="524" width="10" height="10" rx="2" style="animation-delay:13.860s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1103" y="524" width="10" height="10" rx="2" style="animation-delay:13.915s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1116" y="524" width="10" height="10" rx="2" style="animation-delay:13.970s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1129" y="524" width="10" height="10" rx="2" style="animation-delay:14.025s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1142" y="524" width="10" height="10" rx="2" style="animation-delay:14.080s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1155" y="524" width="10" height="10" rx="2" style="animation-delay:14.135s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1168" y="524" width="10" height="10" rx="2" style="animation-delay:14.190s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1181" y="524" width="10" height="10" rx="2" style="animation-delay:14.245s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1194" y="524" width="10" height="10" rx="2" style="animation-delay:14.300s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1207" y="524" width="10" height="10" rx="2" style="animation-delay:14.355s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1220" y="524" width="10" height="10" rx="2" style="animation-delay:14.410s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1233" y="524" width="10" height="10" rx="2" style="animation-delay:14.465s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1246" y="524" width="10" height="10" rx="2" style="animation-delay:14.520s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1259" y="524" width="10" height="10" rx="2" style="animation-delay:14.575s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1272" y="524" width="10" height="10" rx="2" style="animation-delay:14.630s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1285" y="524" width="10" height="10" rx="2" style="animation-delay:14.685s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1298" y="524" width="10" height="10" rx="2" style="animation-delay:14.740s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="635" y="537" width="10" height="10" rx="2" style="animation-delay:14.795s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="648" y="537" width="10" height="10" rx="2" style="animation-delay:14.850s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="661" y="537" width="10" height="10" rx="2" style="animation-delay:14.905s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="674" y="537" width="10" height="10" rx="2" style="animation-delay:14.960s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="687" y="537" width="10" height="10" rx="2" style="animation-delay:15.015s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="700" y="537" width="10" height="10" rx="2" style="animation-delay:15.070s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="713" y="537" width="10" height="10" rx="2" style="animation-delay:15.625s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="726" y="537" width="10" height="10" rx="2" style="animation-delay:15.680s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="739" y="537" width="10" height="10" rx="2" style="animation-delay:15.735s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="752" y="537" width="10" height="10" rx="2" style="animation-delay:15.790s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="765" y="537" width="10" height="10" rx="2" style="animation-delay:15.845s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="778" y="537" width="10" height="10" rx="2" style="animation-delay:15.900s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="791" y="537" width="10" height="10" rx="2" style="animation-delay:15.955s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="804" y="537" width="10" height="10" rx="2" style="animation-delay:16.010s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="817" y="537" width="10" height="10" rx="2" style="animation-delay:16.065s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="830" y="537" width="10" height="10" rx="2" style="animation-delay:16.120s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="843" y="537" width="10" height="10" rx="2" style="animation-delay:16.175s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="856" y="537" width="10" height="10" rx="2" style="animation-delay:16.230s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="869" y="537" width="10" height="10" rx="2" style="animation-delay:16.285s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="882" y="537" width="10" height="10" rx="2" style="animation-delay:16.340s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="895" y="537" width="10" height="10" rx="2" style="animation-delay:16.395s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="908" y="537" width="10" height="10" rx="2" style="animation-delay:16.450s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="921" y="537" width="10" height="10" rx="2" style="animation-delay:16.505s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="934" y="537" width="10" height="10" rx="2" style="animation-delay:16.560s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="947" y="537" width="10" height="10" rx="2" style="animation-delay:16.615s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="960" y="537" width="10" height="10" rx="2" style="animation-delay:16.670s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="973" y="537" width="10" height="10" rx="2" style="animation-delay:16.725s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="986" y="537" width="10" height="10" rx="2" style="animation-delay:16.780s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="999" y="537" width="10" height="10" rx="2" style="animation-delay:16.835s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1012" y="537" width="10" height="10" rx="2" style="animation-delay:16.890s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="1025" y="537" width="10" height="10" rx="2" style="animation-delay:17.445s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1038" y="537" width="10" height="10" rx="2" style="animation-delay:17.500s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1051" y="537" width="10" height="10" rx="2" style="animation-delay:17.555s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1064" y="537" width="10" height="10" rx="2" style="animation-delay:17.610s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1077" y="537" width="10" height="10" rx="2" style="animation-delay:17.665s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1090" y="537" width="10" height="10" rx="2" style="animation-delay:17.720s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1103" y="537" width="10" height="10" rx="2" style="animation-delay:17.775s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1116" y="537" width="10" height="10" rx="2" style="animation-delay:17.830s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1129" y="537" width="10" height="10" rx="2" style="animation-delay:17.885s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1142" y="537" width="10" height="10" rx="2" style="animation-delay:17.940s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="1155" y="537" width="10" height="10" rx="2" style="animation-delay:18.495s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1168" y="537" width="10" height="10" rx="2" style="animation-delay:18.550s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1181" y="537" width="10" height="10" rx="2" style="animation-delay:18.605s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1194" y="537" width="10" height="10" rx="2" style="animation-delay:18.660s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1207" y="537" width="10" height="10" rx="2" style="animation-delay:18.715s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1220" y="537" width="10" height="10" rx="2" style="animation-delay:18.770s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1233" y="537" width="10" height="10" rx="2" style="animation-delay:18.825s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1246" y="537" width="10" height="10" rx="2" style="animation-delay:18.880s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1259" y="537" width="10" height="10" rx="2" style="animation-delay:18.935s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1272" y="537" width="10" height="10" rx="2" style="animation-delay:18.990s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1285" y="537" width="10" height="10" rx="2" style="animation-delay:19.045s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1298" y="537" width="10" height="10" rx="2" style="animation-delay:19.100s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="635" y="550" width="10" height="10" rx="2" style="animation-delay:19.155s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="648" y="550" width="10" height="10" rx="2" style="animation-delay:19.210s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="661" y="550" width="10" height="10" rx="2" style="animation-delay:19.265s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="674" y="550" width="10" height="10" rx="2" style="animation-delay:19.320s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="687" y="550" width="10" height="10" rx="2" style="animation-delay:19.375s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="700" y="550" width="10" height="10" rx="2" style="animation-delay:19.430s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="713" y="550" width="10" height="10" rx="2" style="animation-delay:19.485s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="726" y="550" width="10" height="10" rx="2" style="animation-delay:19.540s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="739" y="550" width="10" height="10" rx="2" style="animation-delay:19.595s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="752" y="550" width="10" height="10" rx="2" style="animation-delay:19.650s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="765" y="550" width="10" height="10" rx="2" style="animation-delay:19.705s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="778" y="550" width="10" height="10" rx="2" style="animation-delay:19.760s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="791" y="550" width="10" height="10" rx="2" style="animation-delay:19.815s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="804" y="550" width="10" height="10" rx="2" style="animation-delay:19.870s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="817" y="550" width="10" height="10" rx="2" style="animation-delay:19.925s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="830" y="550" width="10" height="10" rx="2" style="animation-delay:19.980s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="843" y="550" width="10" height="10" rx="2" style="animation-delay:20.035s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="856" y="550" width="10" height="10" rx="2" style="animation-delay:20.090s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="869" y="550" width="10" height="10" rx="2" style="animation-delay:20.145s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="882" y="550" width="10" height="10" rx="2" style="animation-delay:20.200s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="895" y="550" width="10" height="10" rx="2" style="animation-delay:20.255s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="908" y="550" width="10" height="10" rx="2" style="animation-delay:20.310s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="921" y="550" width="10" height="10" rx="2" style="animation-delay:20.365s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="934" y="550" width="10" height="10" rx="2" style="animation-delay:20.420s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="947" y="550" width="10" height="10" rx="2" style="animation-delay:20.475s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="960" y="550" width="10" height="10" rx="2" style="animation-delay:20.530s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="973" y="550" width="10" height="10" rx="2" style="animation-delay:20.585s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="986" y="550" width="10" height="10" rx="2" style="animation-delay:20.640s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="999" y="550" width="10" height="10" rx="2" style="animation-delay:20.695s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1012" y="550" width="10" height="10" rx="2" style="animation-delay:20.750s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1025" y="550" width="10" height="10" rx="2" style="animation-delay:20.805s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1038" y="550" width="10" height="10" rx="2" style="animation-delay:20.860s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1051" y="550" width="10" height="10" rx="2" style="animation-delay:20.915s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1064" y="550" width="10" height="10" rx="2" style="animation-delay:20.970s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1077" y="550" width="10" height="10" rx="2" style="animation-delay:21.025s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1090" y="550" width="10" height="10" rx="2" style="animation-delay:21.080s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1103" y="550" width="10" height="10" rx="2" style="animation-delay:21.135s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1116" y="550" width="10" height="10" rx="2" style="animation-delay:21.190s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1129" y="550" width="10" height="10" rx="2" style="animation-delay:21.245s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1142" y="550" width="10" height="10" rx="2" style="animation-delay:21.300s;animation-duration:0.500s"/>
-<rect class="graph-scanner" x="1155" y="550" width="10" height="10" rx="2" style="animation-delay:21.855s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1168" y="550" width="10" height="10" rx="2" style="animation-delay:21.910s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1181" y="550" width="10" height="10" rx="2" style="animation-delay:21.965s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1194" y="550" width="10" height="10" rx="2" style="animation-delay:22.020s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1207" y="550" width="10" height="10" rx="2" style="animation-delay:22.075s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1220" y="550" width="10" height="10" rx="2" style="animation-delay:22.130s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1233" y="550" width="10" height="10" rx="2" style="animation-delay:22.185s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1246" y="550" width="10" height="10" rx="2" style="animation-delay:22.240s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1259" y="550" width="10" height="10" rx="2" style="animation-delay:22.295s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1272" y="550" width="10" height="10" rx="2" style="animation-delay:22.350s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1285" y="550" width="10" height="10" rx="2" style="animation-delay:22.405s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1298" y="550" width="10" height="10" rx="2" style="animation-delay:22.460s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="635" y="563" width="10" height="10" rx="2" style="animation-delay:22.515s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="648" y="563" width="10" height="10" rx="2" style="animation-delay:22.570s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="661" y="563" width="10" height="10" rx="2" style="animation-delay:22.625s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="674" y="563" width="10" height="10" rx="2" style="animation-delay:22.680s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="687" y="563" width="10" height="10" rx="2" style="animation-delay:22.735s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="700" y="563" width="10" height="10" rx="2" style="animation-delay:22.790s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="713" y="563" width="10" height="10" rx="2" style="animation-delay:22.845s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="726" y="563" width="10" height="10" rx="2" style="animation-delay:22.900s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="739" y="563" width="10" height="10" rx="2" style="animation-delay:22.955s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="752" y="563" width="10" height="10" rx="2" style="animation-delay:23.010s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="765" y="563" width="10" height="10" rx="2" style="animation-delay:23.065s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="778" y="563" width="10" height="10" rx="2" style="animation-delay:23.120s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="791" y="563" width="10" height="10" rx="2" style="animation-delay:23.175s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="804" y="563" width="10" height="10" rx="2" style="animation-delay:23.230s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="817" y="563" width="10" height="10" rx="2" style="animation-delay:23.285s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="830" y="563" width="10" height="10" rx="2" style="animation-delay:23.340s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="843" y="563" width="10" height="10" rx="2" style="animation-delay:23.395s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="856" y="563" width="10" height="10" rx="2" style="animation-delay:23.450s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="869" y="563" width="10" height="10" rx="2" style="animation-delay:23.505s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="882" y="563" width="10" height="10" rx="2" style="animation-delay:23.560s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="895" y="563" width="10" height="10" rx="2" style="animation-delay:23.615s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="908" y="563" width="10" height="10" rx="2" style="animation-delay:23.670s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="921" y="563" width="10" height="10" rx="2" style="animation-delay:23.725s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="934" y="563" width="10" height="10" rx="2" style="animation-delay:23.780s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="947" y="563" width="10" height="10" rx="2" style="animation-delay:23.835s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="960" y="563" width="10" height="10" rx="2" style="animation-delay:23.890s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="973" y="563" width="10" height="10" rx="2" style="animation-delay:23.945s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="986" y="563" width="10" height="10" rx="2" style="animation-delay:24.000s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="999" y="563" width="10" height="10" rx="2" style="animation-delay:24.055s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1012" y="563" width="10" height="10" rx="2" style="animation-delay:24.110s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1025" y="563" width="10" height="10" rx="2" style="animation-delay:24.165s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1038" y="563" width="10" height="10" rx="2" style="animation-delay:24.220s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1051" y="563" width="10" height="10" rx="2" style="animation-delay:24.275s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1064" y="563" width="10" height="10" rx="2" style="animation-delay:24.330s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1077" y="563" width="10" height="10" rx="2" style="animation-delay:24.385s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1090" y="563" width="10" height="10" rx="2" style="animation-delay:24.440s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1103" y="563" width="10" height="10" rx="2" style="animation-delay:24.495s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1116" y="563" width="10" height="10" rx="2" style="animation-delay:24.550s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1129" y="563" width="10" height="10" rx="2" style="animation-delay:24.605s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1142" y="563" width="10" height="10" rx="2" style="animation-delay:24.660s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1155" y="563" width="10" height="10" rx="2" style="animation-delay:24.715s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1168" y="563" width="10" height="10" rx="2" style="animation-delay:24.770s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1181" y="563" width="10" height="10" rx="2" style="animation-delay:24.825s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1194" y="563" width="10" height="10" rx="2" style="animation-delay:24.880s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1207" y="563" width="10" height="10" rx="2" style="animation-delay:24.935s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1220" y="563" width="10" height="10" rx="2" style="animation-delay:24.990s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1233" y="563" width="10" height="10" rx="2" style="animation-delay:25.045s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1246" y="563" width="10" height="10" rx="2" style="animation-delay:25.100s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1259" y="563" width="10" height="10" rx="2" style="animation-delay:25.155s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1272" y="563" width="10" height="10" rx="2" style="animation-delay:25.210s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1285" y="563" width="10" height="10" rx="2" style="animation-delay:25.265s;animation-duration:0.055s"/>
-<rect class="graph-scanner" x="1298" y="563" width="10" height="10" rx="2" style="animation-delay:25.320s;animation-duration:0.055s"/>
-<text x="635" y="625" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12px" font-weight="400" fill="#8b949e" text-anchor="start">Current streak: 1 days</text>
+<rect class="graph-scanner" x="1311" y="498" width="10" height="10" rx="2" style="animation-delay:7.575s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="635" y="511" width="10" height="10" rx="2" style="animation-delay:7.630s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="648" y="511" width="10" height="10" rx="2" style="animation-delay:7.685s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="661" y="511" width="10" height="10" rx="2" style="animation-delay:7.740s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="674" y="511" width="10" height="10" rx="2" style="animation-delay:7.795s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="687" y="511" width="10" height="10" rx="2" style="animation-delay:7.850s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="700" y="511" width="10" height="10" rx="2" style="animation-delay:7.905s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="713" y="511" width="10" height="10" rx="2" style="animation-delay:7.960s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="726" y="511" width="10" height="10" rx="2" style="animation-delay:8.015s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="739" y="511" width="10" height="10" rx="2" style="animation-delay:8.070s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="752" y="511" width="10" height="10" rx="2" style="animation-delay:8.125s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="765" y="511" width="10" height="10" rx="2" style="animation-delay:8.180s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="778" y="511" width="10" height="10" rx="2" style="animation-delay:8.235s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="791" y="511" width="10" height="10" rx="2" style="animation-delay:8.290s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="804" y="511" width="10" height="10" rx="2" style="animation-delay:8.345s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="817" y="511" width="10" height="10" rx="2" style="animation-delay:8.400s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="830" y="511" width="10" height="10" rx="2" style="animation-delay:8.455s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="843" y="511" width="10" height="10" rx="2" style="animation-delay:8.510s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="856" y="511" width="10" height="10" rx="2" style="animation-delay:8.565s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="869" y="511" width="10" height="10" rx="2" style="animation-delay:8.620s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="882" y="511" width="10" height="10" rx="2" style="animation-delay:8.675s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="895" y="511" width="10" height="10" rx="2" style="animation-delay:8.730s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="908" y="511" width="10" height="10" rx="2" style="animation-delay:8.785s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="921" y="511" width="10" height="10" rx="2" style="animation-delay:8.840s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="934" y="511" width="10" height="10" rx="2" style="animation-delay:8.895s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="947" y="511" width="10" height="10" rx="2" style="animation-delay:8.950s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="960" y="511" width="10" height="10" rx="2" style="animation-delay:9.005s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="973" y="511" width="10" height="10" rx="2" style="animation-delay:9.060s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="986" y="511" width="10" height="10" rx="2" style="animation-delay:9.115s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="999" y="511" width="10" height="10" rx="2" style="animation-delay:9.170s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1012" y="511" width="10" height="10" rx="2" style="animation-delay:9.225s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="1025" y="511" width="10" height="10" rx="2" style="animation-delay:9.780s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="1038" y="511" width="10" height="10" rx="2" style="animation-delay:10.335s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="1051" y="511" width="10" height="10" rx="2" style="animation-delay:10.890s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1064" y="511" width="10" height="10" rx="2" style="animation-delay:10.945s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1077" y="511" width="10" height="10" rx="2" style="animation-delay:11.000s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1090" y="511" width="10" height="10" rx="2" style="animation-delay:11.055s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1103" y="511" width="10" height="10" rx="2" style="animation-delay:11.110s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1116" y="511" width="10" height="10" rx="2" style="animation-delay:11.165s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1129" y="511" width="10" height="10" rx="2" style="animation-delay:11.220s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1142" y="511" width="10" height="10" rx="2" style="animation-delay:11.275s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1155" y="511" width="10" height="10" rx="2" style="animation-delay:11.330s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1168" y="511" width="10" height="10" rx="2" style="animation-delay:11.385s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1181" y="511" width="10" height="10" rx="2" style="animation-delay:11.440s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1194" y="511" width="10" height="10" rx="2" style="animation-delay:11.495s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1207" y="511" width="10" height="10" rx="2" style="animation-delay:11.550s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1220" y="511" width="10" height="10" rx="2" style="animation-delay:11.605s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1233" y="511" width="10" height="10" rx="2" style="animation-delay:11.660s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1246" y="511" width="10" height="10" rx="2" style="animation-delay:11.715s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1259" y="511" width="10" height="10" rx="2" style="animation-delay:11.770s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1272" y="511" width="10" height="10" rx="2" style="animation-delay:11.825s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1285" y="511" width="10" height="10" rx="2" style="animation-delay:11.880s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1298" y="511" width="10" height="10" rx="2" style="animation-delay:11.935s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="635" y="524" width="10" height="10" rx="2" style="animation-delay:11.990s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="648" y="524" width="10" height="10" rx="2" style="animation-delay:12.045s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="661" y="524" width="10" height="10" rx="2" style="animation-delay:12.100s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="674" y="524" width="10" height="10" rx="2" style="animation-delay:12.155s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="687" y="524" width="10" height="10" rx="2" style="animation-delay:12.210s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="700" y="524" width="10" height="10" rx="2" style="animation-delay:12.265s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="713" y="524" width="10" height="10" rx="2" style="animation-delay:12.320s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="726" y="524" width="10" height="10" rx="2" style="animation-delay:12.375s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="739" y="524" width="10" height="10" rx="2" style="animation-delay:12.430s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="752" y="524" width="10" height="10" rx="2" style="animation-delay:12.485s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="765" y="524" width="10" height="10" rx="2" style="animation-delay:12.540s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="778" y="524" width="10" height="10" rx="2" style="animation-delay:12.595s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="791" y="524" width="10" height="10" rx="2" style="animation-delay:12.650s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="804" y="524" width="10" height="10" rx="2" style="animation-delay:12.705s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="817" y="524" width="10" height="10" rx="2" style="animation-delay:12.760s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="830" y="524" width="10" height="10" rx="2" style="animation-delay:12.815s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="843" y="524" width="10" height="10" rx="2" style="animation-delay:12.870s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="856" y="524" width="10" height="10" rx="2" style="animation-delay:12.925s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="869" y="524" width="10" height="10" rx="2" style="animation-delay:12.980s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="882" y="524" width="10" height="10" rx="2" style="animation-delay:13.035s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="895" y="524" width="10" height="10" rx="2" style="animation-delay:13.090s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="908" y="524" width="10" height="10" rx="2" style="animation-delay:13.145s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="921" y="524" width="10" height="10" rx="2" style="animation-delay:13.200s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="934" y="524" width="10" height="10" rx="2" style="animation-delay:13.255s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="947" y="524" width="10" height="10" rx="2" style="animation-delay:13.310s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="960" y="524" width="10" height="10" rx="2" style="animation-delay:13.365s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="973" y="524" width="10" height="10" rx="2" style="animation-delay:13.420s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="986" y="524" width="10" height="10" rx="2" style="animation-delay:13.475s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="999" y="524" width="10" height="10" rx="2" style="animation-delay:13.530s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1012" y="524" width="10" height="10" rx="2" style="animation-delay:13.585s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1025" y="524" width="10" height="10" rx="2" style="animation-delay:13.640s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1038" y="524" width="10" height="10" rx="2" style="animation-delay:13.695s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1051" y="524" width="10" height="10" rx="2" style="animation-delay:13.750s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1064" y="524" width="10" height="10" rx="2" style="animation-delay:13.805s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1077" y="524" width="10" height="10" rx="2" style="animation-delay:13.860s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1090" y="524" width="10" height="10" rx="2" style="animation-delay:13.915s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1103" y="524" width="10" height="10" rx="2" style="animation-delay:13.970s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1116" y="524" width="10" height="10" rx="2" style="animation-delay:14.025s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1129" y="524" width="10" height="10" rx="2" style="animation-delay:14.080s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1142" y="524" width="10" height="10" rx="2" style="animation-delay:14.135s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1155" y="524" width="10" height="10" rx="2" style="animation-delay:14.190s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1168" y="524" width="10" height="10" rx="2" style="animation-delay:14.245s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1181" y="524" width="10" height="10" rx="2" style="animation-delay:14.300s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1194" y="524" width="10" height="10" rx="2" style="animation-delay:14.355s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1207" y="524" width="10" height="10" rx="2" style="animation-delay:14.410s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1220" y="524" width="10" height="10" rx="2" style="animation-delay:14.465s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1233" y="524" width="10" height="10" rx="2" style="animation-delay:14.520s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1246" y="524" width="10" height="10" rx="2" style="animation-delay:14.575s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1259" y="524" width="10" height="10" rx="2" style="animation-delay:14.630s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1272" y="524" width="10" height="10" rx="2" style="animation-delay:14.685s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1285" y="524" width="10" height="10" rx="2" style="animation-delay:14.740s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1298" y="524" width="10" height="10" rx="2" style="animation-delay:14.795s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="635" y="537" width="10" height="10" rx="2" style="animation-delay:14.850s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="648" y="537" width="10" height="10" rx="2" style="animation-delay:14.905s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="661" y="537" width="10" height="10" rx="2" style="animation-delay:14.960s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="674" y="537" width="10" height="10" rx="2" style="animation-delay:15.015s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="687" y="537" width="10" height="10" rx="2" style="animation-delay:15.070s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="700" y="537" width="10" height="10" rx="2" style="animation-delay:15.125s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="713" y="537" width="10" height="10" rx="2" style="animation-delay:15.680s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="726" y="537" width="10" height="10" rx="2" style="animation-delay:15.735s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="739" y="537" width="10" height="10" rx="2" style="animation-delay:15.790s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="752" y="537" width="10" height="10" rx="2" style="animation-delay:15.845s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="765" y="537" width="10" height="10" rx="2" style="animation-delay:15.900s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="778" y="537" width="10" height="10" rx="2" style="animation-delay:15.955s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="791" y="537" width="10" height="10" rx="2" style="animation-delay:16.010s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="804" y="537" width="10" height="10" rx="2" style="animation-delay:16.065s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="817" y="537" width="10" height="10" rx="2" style="animation-delay:16.120s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="830" y="537" width="10" height="10" rx="2" style="animation-delay:16.175s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="843" y="537" width="10" height="10" rx="2" style="animation-delay:16.230s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="856" y="537" width="10" height="10" rx="2" style="animation-delay:16.285s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="869" y="537" width="10" height="10" rx="2" style="animation-delay:16.340s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="882" y="537" width="10" height="10" rx="2" style="animation-delay:16.395s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="895" y="537" width="10" height="10" rx="2" style="animation-delay:16.450s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="908" y="537" width="10" height="10" rx="2" style="animation-delay:16.505s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="921" y="537" width="10" height="10" rx="2" style="animation-delay:16.560s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="934" y="537" width="10" height="10" rx="2" style="animation-delay:16.615s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="947" y="537" width="10" height="10" rx="2" style="animation-delay:16.670s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="960" y="537" width="10" height="10" rx="2" style="animation-delay:16.725s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="973" y="537" width="10" height="10" rx="2" style="animation-delay:16.780s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="986" y="537" width="10" height="10" rx="2" style="animation-delay:16.835s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="999" y="537" width="10" height="10" rx="2" style="animation-delay:16.890s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1012" y="537" width="10" height="10" rx="2" style="animation-delay:16.945s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="1025" y="537" width="10" height="10" rx="2" style="animation-delay:17.500s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1038" y="537" width="10" height="10" rx="2" style="animation-delay:17.555s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1051" y="537" width="10" height="10" rx="2" style="animation-delay:17.610s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1064" y="537" width="10" height="10" rx="2" style="animation-delay:17.665s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1077" y="537" width="10" height="10" rx="2" style="animation-delay:17.720s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1090" y="537" width="10" height="10" rx="2" style="animation-delay:17.775s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1103" y="537" width="10" height="10" rx="2" style="animation-delay:17.830s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1116" y="537" width="10" height="10" rx="2" style="animation-delay:17.885s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1129" y="537" width="10" height="10" rx="2" style="animation-delay:17.940s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1142" y="537" width="10" height="10" rx="2" style="animation-delay:17.995s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="1155" y="537" width="10" height="10" rx="2" style="animation-delay:18.550s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1168" y="537" width="10" height="10" rx="2" style="animation-delay:18.605s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1181" y="537" width="10" height="10" rx="2" style="animation-delay:18.660s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1194" y="537" width="10" height="10" rx="2" style="animation-delay:18.715s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1207" y="537" width="10" height="10" rx="2" style="animation-delay:18.770s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1220" y="537" width="10" height="10" rx="2" style="animation-delay:18.825s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1233" y="537" width="10" height="10" rx="2" style="animation-delay:18.880s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1246" y="537" width="10" height="10" rx="2" style="animation-delay:18.935s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1259" y="537" width="10" height="10" rx="2" style="animation-delay:18.990s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1272" y="537" width="10" height="10" rx="2" style="animation-delay:19.045s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1285" y="537" width="10" height="10" rx="2" style="animation-delay:19.100s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1298" y="537" width="10" height="10" rx="2" style="animation-delay:19.155s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="635" y="550" width="10" height="10" rx="2" style="animation-delay:19.210s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="648" y="550" width="10" height="10" rx="2" style="animation-delay:19.265s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="661" y="550" width="10" height="10" rx="2" style="animation-delay:19.320s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="674" y="550" width="10" height="10" rx="2" style="animation-delay:19.375s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="687" y="550" width="10" height="10" rx="2" style="animation-delay:19.430s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="700" y="550" width="10" height="10" rx="2" style="animation-delay:19.485s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="713" y="550" width="10" height="10" rx="2" style="animation-delay:19.540s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="726" y="550" width="10" height="10" rx="2" style="animation-delay:19.595s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="739" y="550" width="10" height="10" rx="2" style="animation-delay:19.650s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="752" y="550" width="10" height="10" rx="2" style="animation-delay:19.705s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="765" y="550" width="10" height="10" rx="2" style="animation-delay:19.760s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="778" y="550" width="10" height="10" rx="2" style="animation-delay:19.815s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="791" y="550" width="10" height="10" rx="2" style="animation-delay:19.870s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="804" y="550" width="10" height="10" rx="2" style="animation-delay:19.925s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="817" y="550" width="10" height="10" rx="2" style="animation-delay:19.980s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="830" y="550" width="10" height="10" rx="2" style="animation-delay:20.035s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="843" y="550" width="10" height="10" rx="2" style="animation-delay:20.090s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="856" y="550" width="10" height="10" rx="2" style="animation-delay:20.145s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="869" y="550" width="10" height="10" rx="2" style="animation-delay:20.200s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="882" y="550" width="10" height="10" rx="2" style="animation-delay:20.255s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="895" y="550" width="10" height="10" rx="2" style="animation-delay:20.310s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="908" y="550" width="10" height="10" rx="2" style="animation-delay:20.365s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="921" y="550" width="10" height="10" rx="2" style="animation-delay:20.420s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="934" y="550" width="10" height="10" rx="2" style="animation-delay:20.475s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="947" y="550" width="10" height="10" rx="2" style="animation-delay:20.530s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="960" y="550" width="10" height="10" rx="2" style="animation-delay:20.585s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="973" y="550" width="10" height="10" rx="2" style="animation-delay:20.640s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="986" y="550" width="10" height="10" rx="2" style="animation-delay:20.695s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="999" y="550" width="10" height="10" rx="2" style="animation-delay:20.750s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1012" y="550" width="10" height="10" rx="2" style="animation-delay:20.805s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1025" y="550" width="10" height="10" rx="2" style="animation-delay:20.860s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1038" y="550" width="10" height="10" rx="2" style="animation-delay:20.915s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1051" y="550" width="10" height="10" rx="2" style="animation-delay:20.970s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1064" y="550" width="10" height="10" rx="2" style="animation-delay:21.025s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1077" y="550" width="10" height="10" rx="2" style="animation-delay:21.080s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1090" y="550" width="10" height="10" rx="2" style="animation-delay:21.135s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1103" y="550" width="10" height="10" rx="2" style="animation-delay:21.190s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1116" y="550" width="10" height="10" rx="2" style="animation-delay:21.245s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1129" y="550" width="10" height="10" rx="2" style="animation-delay:21.300s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1142" y="550" width="10" height="10" rx="2" style="animation-delay:21.355s;animation-duration:0.500s"/>
+<rect class="graph-scanner" x="1155" y="550" width="10" height="10" rx="2" style="animation-delay:21.910s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1168" y="550" width="10" height="10" rx="2" style="animation-delay:21.965s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1181" y="550" width="10" height="10" rx="2" style="animation-delay:22.020s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1194" y="550" width="10" height="10" rx="2" style="animation-delay:22.075s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1207" y="550" width="10" height="10" rx="2" style="animation-delay:22.130s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1220" y="550" width="10" height="10" rx="2" style="animation-delay:22.185s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1233" y="550" width="10" height="10" rx="2" style="animation-delay:22.240s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1246" y="550" width="10" height="10" rx="2" style="animation-delay:22.295s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1259" y="550" width="10" height="10" rx="2" style="animation-delay:22.350s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1272" y="550" width="10" height="10" rx="2" style="animation-delay:22.405s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1285" y="550" width="10" height="10" rx="2" style="animation-delay:22.460s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1298" y="550" width="10" height="10" rx="2" style="animation-delay:22.515s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="635" y="563" width="10" height="10" rx="2" style="animation-delay:22.570s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="648" y="563" width="10" height="10" rx="2" style="animation-delay:22.625s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="661" y="563" width="10" height="10" rx="2" style="animation-delay:22.680s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="674" y="563" width="10" height="10" rx="2" style="animation-delay:22.735s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="687" y="563" width="10" height="10" rx="2" style="animation-delay:22.790s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="700" y="563" width="10" height="10" rx="2" style="animation-delay:22.845s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="713" y="563" width="10" height="10" rx="2" style="animation-delay:22.900s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="726" y="563" width="10" height="10" rx="2" style="animation-delay:22.955s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="739" y="563" width="10" height="10" rx="2" style="animation-delay:23.010s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="752" y="563" width="10" height="10" rx="2" style="animation-delay:23.065s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="765" y="563" width="10" height="10" rx="2" style="animation-delay:23.120s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="778" y="563" width="10" height="10" rx="2" style="animation-delay:23.175s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="791" y="563" width="10" height="10" rx="2" style="animation-delay:23.230s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="804" y="563" width="10" height="10" rx="2" style="animation-delay:23.285s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="817" y="563" width="10" height="10" rx="2" style="animation-delay:23.340s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="830" y="563" width="10" height="10" rx="2" style="animation-delay:23.395s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="843" y="563" width="10" height="10" rx="2" style="animation-delay:23.450s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="856" y="563" width="10" height="10" rx="2" style="animation-delay:23.505s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="869" y="563" width="10" height="10" rx="2" style="animation-delay:23.560s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="882" y="563" width="10" height="10" rx="2" style="animation-delay:23.615s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="895" y="563" width="10" height="10" rx="2" style="animation-delay:23.670s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="908" y="563" width="10" height="10" rx="2" style="animation-delay:23.725s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="921" y="563" width="10" height="10" rx="2" style="animation-delay:23.780s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="934" y="563" width="10" height="10" rx="2" style="animation-delay:23.835s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="947" y="563" width="10" height="10" rx="2" style="animation-delay:23.890s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="960" y="563" width="10" height="10" rx="2" style="animation-delay:23.945s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="973" y="563" width="10" height="10" rx="2" style="animation-delay:24.000s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="986" y="563" width="10" height="10" rx="2" style="animation-delay:24.055s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="999" y="563" width="10" height="10" rx="2" style="animation-delay:24.110s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1012" y="563" width="10" height="10" rx="2" style="animation-delay:24.165s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1025" y="563" width="10" height="10" rx="2" style="animation-delay:24.220s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1038" y="563" width="10" height="10" rx="2" style="animation-delay:24.275s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1051" y="563" width="10" height="10" rx="2" style="animation-delay:24.330s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1064" y="563" width="10" height="10" rx="2" style="animation-delay:24.385s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1077" y="563" width="10" height="10" rx="2" style="animation-delay:24.440s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1090" y="563" width="10" height="10" rx="2" style="animation-delay:24.495s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1103" y="563" width="10" height="10" rx="2" style="animation-delay:24.550s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1116" y="563" width="10" height="10" rx="2" style="animation-delay:24.605s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1129" y="563" width="10" height="10" rx="2" style="animation-delay:24.660s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1142" y="563" width="10" height="10" rx="2" style="animation-delay:24.715s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1155" y="563" width="10" height="10" rx="2" style="animation-delay:24.770s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1168" y="563" width="10" height="10" rx="2" style="animation-delay:24.825s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1181" y="563" width="10" height="10" rx="2" style="animation-delay:24.880s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1194" y="563" width="10" height="10" rx="2" style="animation-delay:24.935s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1207" y="563" width="10" height="10" rx="2" style="animation-delay:24.990s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1220" y="563" width="10" height="10" rx="2" style="animation-delay:25.045s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1233" y="563" width="10" height="10" rx="2" style="animation-delay:25.100s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1246" y="563" width="10" height="10" rx="2" style="animation-delay:25.155s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1259" y="563" width="10" height="10" rx="2" style="animation-delay:25.210s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1272" y="563" width="10" height="10" rx="2" style="animation-delay:25.265s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1285" y="563" width="10" height="10" rx="2" style="animation-delay:25.320s;animation-duration:0.055s"/>
+<rect class="graph-scanner" x="1298" y="563" width="10" height="10" rx="2" style="animation-delay:25.375s;animation-duration:0.055s"/>
+<text x="635" y="625" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12px" font-weight="400" fill="#8b949e" text-anchor="start">Current streak: 0 days</text>
 <text x="870" y="625" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12px" font-weight="400" fill="#8b949e" text-anchor="start">Longest: 2 days</text>
 <text x="1090" y="625" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12px" font-weight="400" fill="#8b949e" text-anchor="start">Repositories: 11</text>
 </g>
@@ -2948,7 +2952,7 @@ style="animation-delay:0.50s">
 
 
 <text x="635" y="735" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14px" font-weight="700" fill="#d29922" text-anchor="start">STREAK STATS</text>
-<text x="635" y="790" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="34px" font-weight="700" fill="#c9d1d9" text-anchor="start">1</text>
+<text x="635" y="790" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="34px" font-weight="700" fill="#c9d1d9" text-anchor="start">0</text>
 <text x="705" y="790" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11px" font-weight="400" fill="#8b949e" text-anchor="start">CURRENT</text>
 <text x="635" y="840" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28px" font-weight="700" fill="#c9d1d9" text-anchor="start">2</text>
 <text x="705" y="840" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11px" font-weight="400" fill="#8b949e" text-anchor="start">LONGEST</text>
