@@ -1358,7 +1358,7 @@ font-weight="400"
 fill="#3fb950"
 text-anchor="start"
 class="runtime-text"
-style="animation-delay:0.68s">[OK] activity stream :: 3 events</text>
+style="animation-delay:0.68s">[OK] activity stream :: 2 events</text>
 
 
 <text
@@ -3365,7 +3365,6 @@ style="animation-delay:0.60s">
 <text x="1225" y="735" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14px" font-weight="700" fill="#3fb950" text-anchor="start">RECENT ACTIVITY</text>
 <text x="1225" y="770" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10px" font-weight="400" fill="#c9d1d9" text-anchor="start">• CreateEvent: Aditya-oss-glitch/Det...</text>
 <text x="1225" y="793" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10px" font-weight="400" fill="#c9d1d9" text-anchor="start">• CreateEvent: Aditya-oss-glitch/job...</text>
-<text x="1225" y="816" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10px" font-weight="400" fill="#c9d1d9" text-anchor="start">• PushEvent: i-lakshyatripathi/G01...</text>
 </g>
 
 <g
